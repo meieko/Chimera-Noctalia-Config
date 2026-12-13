@@ -19,7 +19,7 @@ printf "This will overwrite your noctalia config. Y/N? "
 read -r response 
 case  "$response" in
  [yY]|[yY][eE][sS])
-mkdir -p ~/.local/state/noctalia
+mkdir -p ~/.config/state/noctalia
 
 cp niri.kdl ~/.config/niri/config.kdl
 cp noctaliastate.toml ~/.local/state/noctalia/state.toml
