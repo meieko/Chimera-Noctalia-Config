@@ -20,8 +20,7 @@ read -r response
 case  "$response" in
  [yY]|[yY][eE][sS])
 mkdir -p ~/.local/state/noctalia
-
-cp niri.kdl ~/.config/niri/config.kdl
+ 
 cp noctaliastate.toml ~/.local/state/noctalia/state.toml
 cp noctaliasettings.toml ~/.local/state/noctalia/settings.toml
  echo "overwriting"
